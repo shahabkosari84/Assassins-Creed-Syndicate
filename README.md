@@ -1,1 +1,12 @@
-# Assassins-Creed-Syndicate
+# DinoWeb — Assassin's Creed Syndicate dossier
+
+## اجرا
+1. ZIP را Extract کنید.
+2. پوشه `DinoWeb_Syndicate` را در VS Code باز کنید.
+3. فایل `index.html` را با افزونه Live Server اجرا کنید؛ یا مستقیماً در مرورگر باز کنید.
+
+## ساختار
+تمام فایل‌های HTML، CSS، JavaScript و تصاویر در ریشه همین پوشه هستند. هیچ مسیر `images/` یا وابستگی به فریم‌ورک وجود ندارد.
+
+## نکته
+فونت‌ها از Google Fonts بارگیری می‌شوند؛ در صورت قطع اینترنت، سایت با فونت جایگزین سیستم نیز اجرا می‌شود. پروژه یک اثر هواداری غیررسمی است.
